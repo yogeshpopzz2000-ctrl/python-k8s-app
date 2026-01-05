@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: python-app
-        image: dockerhub_username/python-k8s-app:latest
+        image: yogesh8801/python-k8s-app:latest
         ports:
         - containerPort: 5000
